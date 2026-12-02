@@ -16,7 +16,7 @@
 | 7 | Đếm số nút có giá trị chẵn |
 | 8 | Hiển thị các giá trị nằm trên cây con trái của gốc |
 
-### bài tập cuối sách (6.7.2. Bài tập áp dụng)
+### bài tập cuối sách 
 
 | Bài | Nội dung |
 |---|---|
