@@ -5,7 +5,7 @@
 - Lớp: 124251
 ## Bài đã làm
 
-### bài tập chương (4.3. Bài tập thực hành)
+### bài tập chương 
 
 | Bài | Nội dung |
 |---|---|
